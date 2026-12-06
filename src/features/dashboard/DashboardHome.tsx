@@ -1,4 +1,3 @@
-import { Text } from "@/components/atoms/Text";
 import { PageHeading } from "@/components/molecules/PageHeading";
 import { PreviewRow } from "@/components/molecules/PreviewRow";
 import { PreviewPanel } from "@/components/organisms/PreviewPanel";
@@ -14,15 +13,12 @@ export function DashboardHome() {
         <div className="space-y-8">
             <div className="space-y-2">
                 <PageHeading eyebrow="OVERVIEW" title="대시보드 홈" />
-                <Text as="p" variant="caption">
-                    거래와 정산 현황을 미리 보고, 필요한 메뉴로 바로 이동할 수 있습니다.
-                </Text>
             </div>
 
             <div className="grid gap-5 lg:grid-cols-2">
                 <PreviewPanel
                     title="거래 관리"
-                    description="최근 거래 내역 미리보기입니다. 행을 누르면 거래 관리로 이동합니다."
+                    description="최근 거래 내역입니다."
                     href="/admin/trades"
                 >
                     {DASHBOARD_TRADE_PREVIEWS.map((trade) => (
@@ -39,7 +35,7 @@ export function DashboardHome() {
 
                 <PreviewPanel
                     title="정산 관리"
-                    description="최근 정산 요청 미리보기입니다. 행을 누르면 정산 관리로 이동합니다."
+                    description="최근 정산 요청입니다."
                     href="/admin/settlements"
                 >
                     {DASHBOARD_SETTLEMENT_PREVIEWS.map((settlement) => (
