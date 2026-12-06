@@ -1,19 +1,11 @@
 import type { Metadata } from "next";
 
-import { Text } from "@/components/atoms/Text";
-import { PageHeading } from "@/components/molecules/PageHeading";
+import { TradeManagementPage } from "@/features/trades/TradeManagementPage";
 
 export const metadata: Metadata = {
-    title: "거래 관리 · Spark Admin",
+    title: "거래 관리 · ReSpark Admin",
 };
 
 export default function AdminTradesPage() {
-    return (
-        <div className="space-y-2">
-            <PageHeading eyebrow="TRADES" title="거래 관리" />
-            <Text as="p" variant="caption">
-                거래 관리 상세 화면은 다음 단계에서 구현합니다.
-            </Text>
-        </div>
-    );
+    return <TradeManagementPage />;
 }
