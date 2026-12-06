@@ -9,6 +9,7 @@ const VARIANT_CLASS = {
 
 type InputProps = {
     id: string;
+    name?: string;
     value: string;
     onChange: (value: string) => void;
     placeholder?: string;
@@ -22,6 +23,7 @@ type InputProps = {
 
 export function Input({
     id,
+    name,
     value,
     onChange,
     placeholder,
@@ -35,6 +37,7 @@ export function Input({
     return (
         <input
             id={id}
+            name={name}
             type={type}
             value={value}
             placeholder={placeholder}
