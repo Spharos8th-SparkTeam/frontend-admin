@@ -1,0 +1,5 @@
+:root {
+    --background: #fff8f2;
+    --foreground: #29264b;
+    --font-display: var(--font-nunito), "Nunito", "Noto Sans KR", "Nanum Gothic", sans-serif;
+}
